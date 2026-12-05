@@ -1,4 +1,4 @@
-# Apresentação da Solução
+# Apresentação
 
 Neste trabalho, usamos uma gravação de dança para animar um avatar 3D. Criamos o personagem no Avaturn e usamos o DeepMotion Animate 3D para aplicar os movimentos da gravação ao avatar.
 
