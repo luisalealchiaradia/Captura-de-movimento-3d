@@ -8,8 +8,8 @@
 
 ## Integrantes
 
-- Luisa Leal da Costa Chiaradia (USUÁRIO GITHUB - E-MAIL GITHUB)
-- Giovana Bomfim Freire Damasceno (USUÁRIO GITHUB - E-MAIL GITHUB)
+- Luisa Leal da Costa Chiaradia ([@luisalealchiaradia](https://github.com/luisalealchiaradia) - luisalealcostac@gmail.com)
+- Giovana Bomfim Freire Damasceno ([@giovanabomfim2](https://github.com/giovanabomfim2) - giovanabomfim2@gmail.com)
 
 ## Professor
 
